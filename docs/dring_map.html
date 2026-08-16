@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_20393088ffd7be3b5de103eec2989b4d {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_20393088ffd7be3b5de103eec2989b4d" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_20393088ffd7be3b5de103eec2989b4d = L.map(
+                "map_20393088ffd7be3b5de103eec2989b4d",
+                {
+                    center: [53.3331, -8.0],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 7,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_451cc851ee8b1f4b1690d3f7b5824b8f = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_451cc851ee8b1f4b1690d3f7b5824b8f.addTo(map_20393088ffd7be3b5de103eec2989b4d);
+        
+    
+            var marker_3be6e94e4d7ce65cb2eafde9e365cde3 = L.marker(
+                [53.8192, -7.53597],
+                {
+}
+            ).addTo(map_20393088ffd7be3b5de103eec2989b4d);
+        
+    
+        var popup_19013609a6b710e62c3a143a06daa7bf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ce2b8af89961cbc078d6900d199526f7 = $(`<div id="html_ce2b8af89961cbc078d6900d199526f7" style="width: 100.0%; height: 100.0%;">Droing, An Longfort (1)</div>`)[0];
+                popup_19013609a6b710e62c3a143a06daa7bf.setContent(html_ce2b8af89961cbc078d6900d199526f7);
+            
+        
+
+        marker_3be6e94e4d7ce65cb2eafde9e365cde3.bindPopup(popup_19013609a6b710e62c3a143a06daa7bf)
+        ;
+
+        
+    
+    
+            marker_3be6e94e4d7ce65cb2eafde9e365cde3.bindTooltip(
+                `<div>
+                     Droing, An Longfort (1)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_207084d7edf74840defa04e2dd6dc597 = L.marker(
+                [53.8136, -7.52932],
+                {
+}
+            ).addTo(map_20393088ffd7be3b5de103eec2989b4d);
+        
+    
+        var popup_d602414d7f2f78ceb3b2a739771d7946 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d5c21f6d3184caa43b8f9c0396f38dc2 = $(`<div id="html_d5c21f6d3184caa43b8f9c0396f38dc2" style="width: 100.0%; height: 100.0%;">Droing, An Longfort (2)</div>`)[0];
+                popup_d602414d7f2f78ceb3b2a739771d7946.setContent(html_d5c21f6d3184caa43b8f9c0396f38dc2);
+            
+        
+
+        marker_207084d7edf74840defa04e2dd6dc597.bindPopup(popup_d602414d7f2f78ceb3b2a739771d7946)
+        ;
+
+        
+    
+    
+            marker_207084d7edf74840defa04e2dd6dc597.bindTooltip(
+                `<div>
+                     Droing, An Longfort (2)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_600cda9ffa8b1ef3013d52544fdae74c = L.marker(
+                [54.057, -7.57503],
+                {
+}
+            ).addTo(map_20393088ffd7be3b5de103eec2989b4d);
+        
+    
+        var popup_ae9bfeff35b791cca3db96fa62a305a2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e75b276cca94cd966f85bfc32b0542e2 = $(`<div id="html_e75b276cca94cd966f85bfc32b0542e2" style="width: 100.0%; height: 100.0%;">Droing, An Cabhán</div>`)[0];
+                popup_ae9bfeff35b791cca3db96fa62a305a2.setContent(html_e75b276cca94cd966f85bfc32b0542e2);
+            
+        
+
+        marker_600cda9ffa8b1ef3013d52544fdae74c.bindPopup(popup_ae9bfeff35b791cca3db96fa62a305a2)
+        ;
+
+        
+    
+    
+            marker_600cda9ffa8b1ef3013d52544fdae74c.bindTooltip(
+                `<div>
+                     Droing, An Cabhán
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_96db3b7ff37eda99b6ab564cbef077e5 = L.marker(
+                [54.0518, -7.2154],
+                {
+}
+            ).addTo(map_20393088ffd7be3b5de103eec2989b4d);
+        
+    
+        var popup_f5379a30a48073c2ca1e5e499b8c43f2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f47d645aff4155ecbf1af978f6115344 = $(`<div id="html_f47d645aff4155ecbf1af978f6115344" style="width: 100.0%; height: 100.0%;">Drong, An Cabhán (1)</div>`)[0];
+                popup_f5379a30a48073c2ca1e5e499b8c43f2.setContent(html_f47d645aff4155ecbf1af978f6115344);
+            
+        
+
+        marker_96db3b7ff37eda99b6ab564cbef077e5.bindPopup(popup_f5379a30a48073c2ca1e5e499b8c43f2)
+        ;
+
+        
+    
+    
+            marker_96db3b7ff37eda99b6ab564cbef077e5.bindTooltip(
+                `<div>
+                     Drong, An Cabhán (1)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_57fbd8f25fd8d5c15d15dee0319e6e4b = L.marker(
+                [54.0327, -7.24688],
+                {
+}
+            ).addTo(map_20393088ffd7be3b5de103eec2989b4d);
+        
+    
+        var popup_7b0088e2a7c35551e83f0fda28b37693 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9b8ebc0da94e2f902d4aeee36c398825 = $(`<div id="html_9b8ebc0da94e2f902d4aeee36c398825" style="width: 100.0%; height: 100.0%;">Drong, An Cabhán (2)</div>`)[0];
+                popup_7b0088e2a7c35551e83f0fda28b37693.setContent(html_9b8ebc0da94e2f902d4aeee36c398825);
+            
+        
+
+        marker_57fbd8f25fd8d5c15d15dee0319e6e4b.bindPopup(popup_7b0088e2a7c35551e83f0fda28b37693)
+        ;
+
+        
+    
+    
+            marker_57fbd8f25fd8d5c15d15dee0319e6e4b.bindTooltip(
+                `<div>
+                     Drong, An Cabhán (2)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_29a87ce225bcae5088b2f1043014f2bd = L.marker(
+                [54.0301, -7.24018],
+                {
+}
+            ).addTo(map_20393088ffd7be3b5de103eec2989b4d);
+        
+    
+        var popup_8ae7754357fd469187fe7997fee0dc08 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a99f3d195be62775935796f282af87bb = $(`<div id="html_a99f3d195be62775935796f282af87bb" style="width: 100.0%; height: 100.0%;">Drong, An Cabhán (3)</div>`)[0];
+                popup_8ae7754357fd469187fe7997fee0dc08.setContent(html_a99f3d195be62775935796f282af87bb);
+            
+        
+
+        marker_29a87ce225bcae5088b2f1043014f2bd.bindPopup(popup_8ae7754357fd469187fe7997fee0dc08)
+        ;
+
+        
+    
+    
+            marker_29a87ce225bcae5088b2f1043014f2bd.bindTooltip(
+                `<div>
+                     Drong, An Cabhán (3)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_03dc71f394c1975480cfd239dd0362e5 = L.marker(
+                [54.0368, -7.25203],
+                {
+}
+            ).addTo(map_20393088ffd7be3b5de103eec2989b4d);
+        
+    
+        var popup_4a029f0dc17ed3e5f0399c112eeba52a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e2b794fd0d515f778885e56660ee378b = $(`<div id="html_e2b794fd0d515f778885e56660ee378b" style="width: 100.0%; height: 100.0%;">Drong, An Cabhán (4)</div>`)[0];
+                popup_4a029f0dc17ed3e5f0399c112eeba52a.setContent(html_e2b794fd0d515f778885e56660ee378b);
+            
+        
+
+        marker_03dc71f394c1975480cfd239dd0362e5.bindPopup(popup_4a029f0dc17ed3e5f0399c112eeba52a)
+        ;
+
+        
+    
+    
+            marker_03dc71f394c1975480cfd239dd0362e5.bindTooltip(
+                `<div>
+                     Drong, An Cabhán (4)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_99d78facddba861aaff4c2e924bbddd2 = L.marker(
+                [54.4286, -7.64508],
+                {
+}
+            ).addTo(map_20393088ffd7be3b5de103eec2989b4d);
+        
+    
+        var popup_30bf7e651f5dc3e602b43b8f69e903a9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5889f02bb2c0b9269b7b105a473895a3 = $(`<div id="html_5889f02bb2c0b9269b7b105a473895a3" style="width: 100.0%; height: 100.0%;">Dring, Fermanagh</div>`)[0];
+                popup_30bf7e651f5dc3e602b43b8f69e903a9.setContent(html_5889f02bb2c0b9269b7b105a473895a3);
+            
+        
+
+        marker_99d78facddba861aaff4c2e924bbddd2.bindPopup(popup_30bf7e651f5dc3e602b43b8f69e903a9)
+        ;
+
+        
+    
+    
+            marker_99d78facddba861aaff4c2e924bbddd2.bindTooltip(
+                `<div>
+                     Dring, Fermanagh
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_65eff4f012802e7eea266d50a55d054a = L.marker(
+                [55.1668, -7.17933],
+                {
+}
+            ).addTo(map_20393088ffd7be3b5de103eec2989b4d);
+        
+    
+        var popup_7eee82858ec1435acac0c6adcbbc7ae9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1e82cd04f507c1379c918e3c9df61d7a = $(`<div id="html_1e82cd04f507c1379c918e3c9df61d7a" style="width: 100.0%; height: 100.0%;">Drong (1), Dún na nGall</div>`)[0];
+                popup_7eee82858ec1435acac0c6adcbbc7ae9.setContent(html_1e82cd04f507c1379c918e3c9df61d7a);
+            
+        
+
+        marker_65eff4f012802e7eea266d50a55d054a.bindPopup(popup_7eee82858ec1435acac0c6adcbbc7ae9)
+        ;
+
+        
+    
+    
+            marker_65eff4f012802e7eea266d50a55d054a.bindTooltip(
+                `<div>
+                     Drong (1), Dún na nGall
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_5915a482f64dd9fa7b5c12538996861d = L.marker(
+                [55.3143, -7.31771],
+                {
+}
+            ).addTo(map_20393088ffd7be3b5de103eec2989b4d);
+        
+    
+        var popup_05030facea596e553ac7876ea77ff2ec = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fbea0042ceb139e6e6c354150bbc8927 = $(`<div id="html_fbea0042ceb139e6e6c354150bbc8927" style="width: 100.0%; height: 100.0%;">Drong (2), Dún na nGall</div>`)[0];
+                popup_05030facea596e553ac7876ea77ff2ec.setContent(html_fbea0042ceb139e6e6c354150bbc8927);
+            
+        
+
+        marker_5915a482f64dd9fa7b5c12538996861d.bindPopup(popup_05030facea596e553ac7876ea77ff2ec)
+        ;
+
+        
+    
+    
+            marker_5915a482f64dd9fa7b5c12538996861d.bindTooltip(
+                `<div>
+                     Drong (2), Dún na nGall
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_5c716d501a6d53bcf15f6809c8f4997a = L.marker(
+                [55.1668, -7.17933],
+                {
+}
+            ).addTo(map_20393088ffd7be3b5de103eec2989b4d);
+        
+    
+        var popup_dc8f07b98cc3df5ccadc6720b0cbbfd1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e9c88e5ca62a124ff66b563fd55f694c = $(`<div id="html_e9c88e5ca62a124ff66b563fd55f694c" style="width: 100.0%; height: 100.0%;">Drong (3), Dún na nGall</div>`)[0];
+                popup_dc8f07b98cc3df5ccadc6720b0cbbfd1.setContent(html_e9c88e5ca62a124ff66b563fd55f694c);
+            
+        
+
+        marker_5c716d501a6d53bcf15f6809c8f4997a.bindPopup(popup_dc8f07b98cc3df5ccadc6720b0cbbfd1)
+        ;
+
+        
+    
+    
+            marker_5c716d501a6d53bcf15f6809c8f4997a.bindTooltip(
+                `<div>
+                     Drong (3), Dún na nGall
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_3d939552c6566539f74d852db1fce723 = L.marker(
+                [52.0251, -10.0364],
+                {
+}
+            ).addTo(map_20393088ffd7be3b5de103eec2989b4d);
+        
+    
+        var popup_9655cd819bd8efb452bb49109634aea8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d1bd93f799454924859dcab50b9cb31e = $(`<div id="html_d1bd93f799454924859dcab50b9cb31e" style="width: 100.0%; height: 100.0%;">Cnoc Droinge, Ciarraí</div>`)[0];
+                popup_9655cd819bd8efb452bb49109634aea8.setContent(html_d1bd93f799454924859dcab50b9cb31e);
+            
+        
+
+        marker_3d939552c6566539f74d852db1fce723.bindPopup(popup_9655cd819bd8efb452bb49109634aea8)
+        ;
+
+        
+    
+    
+            marker_3d939552c6566539f74d852db1fce723.bindTooltip(
+                `<div>
+                     Cnoc Droinge, Ciarraí
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_778c0036199d5b6bd5bd40b11f15bcf4 = L.marker(
+                [53.5655, -9.49709],
+                {
+}
+            ).addTo(map_20393088ffd7be3b5de103eec2989b4d);
+        
+    
+        var popup_e888b19bdfe6cba3d59b8ee6e694b3e0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2e24353a4b0b3edb9695cbdf92507f57 = $(`<div id="html_2e24353a4b0b3edb9695cbdf92507f57" style="width: 100.0%; height: 100.0%;">Droinn, Gaillimh</div>`)[0];
+                popup_e888b19bdfe6cba3d59b8ee6e694b3e0.setContent(html_2e24353a4b0b3edb9695cbdf92507f57);
+            
+        
+
+        marker_778c0036199d5b6bd5bd40b11f15bcf4.bindPopup(popup_e888b19bdfe6cba3d59b8ee6e694b3e0)
+        ;
+
+        
+    
+    
+            marker_778c0036199d5b6bd5bd40b11f15bcf4.bindTooltip(
+                `<div>
+                     Droinn, Gaillimh
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_e45817cfa496ccbedccbb3528af3ef1c = L.marker(
+                [54.3589, -5.98399],
+                {
+}
+            ).addTo(map_20393088ffd7be3b5de103eec2989b4d);
+        
+    
+        var popup_c203cff7785aa67dea50ed28f56c8392 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_661c394b9e0be44a918495a9d53d058b = $(`<div id="html_661c394b9e0be44a918495a9d53d058b" style="width: 100.0%; height: 100.0%;">Drin, Down</div>`)[0];
+                popup_c203cff7785aa67dea50ed28f56c8392.setContent(html_661c394b9e0be44a918495a9d53d058b);
+            
+        
+
+        marker_e45817cfa496ccbedccbb3528af3ef1c.bindPopup(popup_c203cff7785aa67dea50ed28f56c8392)
+        ;
+
+        
+    
+    
+            marker_e45817cfa496ccbedccbb3528af3ef1c.bindTooltip(
+                `<div>
+                     Drin, Down
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_3f07c9b319fe4bf4067e4d3d0daf554c = L.marker(
+                [54.087603, -4.708696],
+                {
+}
+            ).addTo(map_20393088ffd7be3b5de103eec2989b4d);
+        
+    
+        var popup_8d19d38eeffe49a1b79cad8e2ed59398 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3c4d1059b02200493e9c58a7bb15e7b4 = $(`<div id="html_3c4d1059b02200493e9c58a7bb15e7b4" style="width: 100.0%; height: 100.0%;">Big Dhring & Little Dhring, Isle of Man (best guess at coordinates)</div>`)[0];
+                popup_8d19d38eeffe49a1b79cad8e2ed59398.setContent(html_3c4d1059b02200493e9c58a7bb15e7b4);
+            
+        
+
+        marker_3f07c9b319fe4bf4067e4d3d0daf554c.bindPopup(popup_8d19d38eeffe49a1b79cad8e2ed59398)
+        ;
+
+        
+    
+    
+            marker_3f07c9b319fe4bf4067e4d3d0daf554c.bindTooltip(
+                `<div>
+                     Big Dhring & Little Dhring, Isle of Man (best guess at coordinates)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_03a8c8ae94e65141900ec0970e16224d = L.marker(
+                [54.081673, -4.759792],
+                {
+}
+            ).addTo(map_20393088ffd7be3b5de103eec2989b4d);
+        
+    
+        var popup_52831c28301ef000c1176a0924325b66 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_55aec225cbca10d5cb4903655accc01a = $(`<div id="html_55aec225cbca10d5cb4903655accc01a" style="width: 100.0%; height: 100.0%;">Dring, Isle of Man (best guess at coordinates)</div>`)[0];
+                popup_52831c28301ef000c1176a0924325b66.setContent(html_55aec225cbca10d5cb4903655accc01a);
+            
+        
+
+        marker_03a8c8ae94e65141900ec0970e16224d.bindPopup(popup_52831c28301ef000c1176a0924325b66)
+        ;
+
+        
+    
+    
+            marker_03a8c8ae94e65141900ec0970e16224d.bindTooltip(
+                `<div>
+                     Dring, Isle of Man (best guess at coordinates)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+</script>
+</html>
